@@ -1,0 +1,6 @@
+{
+  "name": "ExplainMed: Explainable AI for Medical Images",
+  "description": "ExplainMed: Explainable AI for Medical Images with Grad-CAM, Grad-CAM++, Score-CAM, LIME, SHAP, model comparison, and Gemini multimodal explanations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
