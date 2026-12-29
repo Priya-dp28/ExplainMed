@@ -412,7 +412,11 @@ async function startServer() {
   }
 
   app.listen(PORT, '0.0.0.0', () => {
+<<<<<<< HEAD
     console.log(`ExplainMed server running at http://localhost:${PORT}`);
+=======
+    console.log(`ExplainMed Express + Vite server listening on http://0.0.0.0:${PORT}`);
+>>>>>>> c102804503d55645fded5cbb8525901c716bfad5
   });
 }
 

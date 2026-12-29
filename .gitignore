@@ -5,6 +5,14 @@ __pycache__/
 *.pyc
 .pytest_cache/
 .env
+<<<<<<< HEAD
+=======
+.env.*
+!.env.example
+server.js
+checkpoints/
+datasets/
+>>>>>>> c102804503d55645fded5cbb8525901c716bfad5
 *.db
 *.db-journal
 logs/

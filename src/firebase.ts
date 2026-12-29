@@ -3,7 +3,10 @@ import {
   GoogleAuthProvider,
   getAuth,
   signInWithPopup,
+<<<<<<< HEAD
   signInWithRedirect,
+=======
+>>>>>>> c102804503d55645fded5cbb8525901c716bfad5
   signOut,
   type User,
 } from 'firebase/auth';
@@ -93,6 +96,7 @@ async function testConnection(): Promise<void> {
 
 void testConnection();
 
+<<<<<<< HEAD
 export async function signInWithGoogle(): Promise<User | null> {
   try {
     const credential = await signInWithPopup(auth, googleProvider);
@@ -106,6 +110,12 @@ export async function signInWithGoogle(): Promise<User | null> {
     await signInWithRedirect(auth, googleProvider);
     return null;
   }
+=======
+export async function signInWithGoogle(): Promise<User> {
+  const credential = await signInWithPopup(auth, googleProvider);
+  await syncUserProfile(credential.user);
+  return credential.user;
+>>>>>>> c102804503d55645fded5cbb8525901c716bfad5
 }
 
 export async function signOutUser(): Promise<void> {

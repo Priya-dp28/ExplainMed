@@ -29,7 +29,11 @@ export function MetricsDashboard({ modality, onChangeModality }: MetricsDashboar
             Evaluation Metrics Dashboard
           </h2>
           <p className="text-base text-[#64748B] dark:text-slate-400 mt-0.5">
+<<<<<<< HEAD
             {m.dataset} · Replace with measured validation results before interpreting model performance.
+=======
+            {m.dataset} · Reference validation benchmarks from transfer-learning pipeline (train.py)
+>>>>>>> c102804503d55645fded5cbb8525901c716bfad5
           </p>
         </div>
 
